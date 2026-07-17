@@ -1,1 +1,5 @@
-2026/07/17-15:08:21.091 67fc Delete type=3 #1
+2026/07/17-15:23:08.779 40fc Recovering log #3
+2026/07/17-15:23:08.780 40fc Level-0 table #5: started
+2026/07/17-15:23:08.804 40fc Level-0 table #5: 487781 bytes OK
+2026/07/17-15:23:08.810 40fc Delete type=0 #3
+2026/07/17-15:23:08.810 40fc Delete type=3 #2
