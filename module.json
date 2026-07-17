@@ -1,0 +1,44 @@
+{
+  "id": "fizbans-treasury-of-dragons",
+  "title": "Fizban's Treasury of Dragons",
+  "version": "1.0.0",
+  "manifest": "https://github.com/caterplease/treasury/releases/download/Latest/module.json",
+  "download" : "https://github.com/caterplease/treasury/releases/download/Latest/treasury.zip",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Wizards of the Coast",
+      "flags": {}
+    }
+  ],
+  "flags": {
+    "canUpload": true
+  },
+  "packs": [
+    {
+      "name": "fizbans-items",
+      "label": "Items",
+      "path": "packs/fizbans-items",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "dnd5e",
+      "flags": {}
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {}
+      }
+    ]
+  },
+  "description": ""
+}
